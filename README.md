@@ -63,12 +63,27 @@ To improve the readability of my projects, here is a legend of the emojis in the
 
 
 - [Projects](#projects)
+  - [:bar_chart: :man: AML transaction monitoring: rule design and tuning](#bar_chart-man-aml-transaction-monitoring-rule-design-and-tuning)
   - [:hammer_and_wrench: :man: TradeLog, a free trading journal](#hammer_and_wrench-man-tradelog-a-free-trading-journal)
   - [:hammer_and_wrench: :man: Suhbah, a community app for Muslim reverts](#hammer_and_wrench-man-suhbah-a-community-app-for-muslim-reverts)
   - [:bar_chart: :man: Credit risk prediction with Machine Learning](#bar_chart-man-credit-risk-prediction-with-machine-learning)
   - [:bar_chart: :man: Buy Now Pay Later and consumer financial vulnerability in the UK](#bar_chart-man-buy-now-pay-later-and-consumer-financial-vulnerability-in-the-uk)
   - [:bar_chart: :man: Portfolio analysis with clustering and Monte Carlo simulation](#bar_chart-man-portfolio-analysis-with-clustering-and-monte-carlo-simulation)
   - [:hammer_and_wrench: :man: Fitness tracking web app](#hammer_and_wrench-man-fitness-tracking-web-app)
+
+## [:bar_chart: :man: AML transaction monitoring: rule design and tuning](https://github.com/moali02/aml-transaction-monitoring)
+
+Seven SQL transaction monitoring rules built on 9.5 million synthetic transactions, measuring how many alerts each rule raises, how many are worth reviewing and which laundering typologies it catches.
+
+Tuning three thresholds cut alerts by 32% and saved about 16,600 analyst review hours, while keeping 86% of productive alerts. The write-up also states the trade-off: detection of laundering accounts fell from 11.8% to 10.5%.
+
+<p align="center">
+  <a href="https://public.tableau.com/app/profile/mohammed.mirza2590/viz/AMLTransactionMonitoringDashboard_17963294740400/AMLTransactionMonitoringRuleTuningResults">
+    <img src="https://public.tableau.com/static/images/AM/AMLTransactionMonitoringDashboard_17963294740400/AMLTransactionMonitoringRuleTuningResults/1.png" alt="Tableau dashboard showing alerts and precision before and after tuning, the R01 threshold tuning curve and typology coverage" width="80%">
+  </a>
+</p>
+
+It is built with PostgreSQL and Tableau. You can view the code on [GitHub](https://github.com/moali02/aml-transaction-monitoring) and the [live dashboard on Tableau Public](https://public.tableau.com/app/profile/mohammed.mirza2590/viz/AMLTransactionMonitoringDashboard_17963294740400/AMLTransactionMonitoringRuleTuningResults).
 
 ## [:hammer_and_wrench: :man: TradeLog, a free trading journal](https://www.trade-log.co.uk/)
 
