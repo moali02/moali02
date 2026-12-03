@@ -25,6 +25,7 @@ To get the name of the skill, place your cursor on it.
 <img style="margin: 10px" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" alt="pandas" title="pandas" height="50" />
 <img style="margin: 10px" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" alt="NumPy" title="NumPy" height="50" />
 <img style="margin: 10px" src="https://raw.githubusercontent.com/microsoft/PowerBI-Icons/main/SVG/Power-BI.svg" alt="Power BI and DAX" title="Power BI and DAX" height="50" />
+<img style="margin: 10px" src="img/icons/tableau.svg" alt="Tableau" title="Tableau" height="50" />
 </div>
 
 </td><td valign="top" width="33%">
