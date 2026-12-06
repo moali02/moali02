@@ -194,12 +194,12 @@ The front end is React with Vite and Tailwind. The back end is an Express API wi
 
 # Certifications
 
-Professional certificate and courses completed on LinkedIn Learning.
+LinkedIn Learning certificates of completion.
 
 | Course | Provider | Credential |
 | --- | --- | --- |
-| Data Engineering Professional Certificate by Snowflake | Snowflake, LinkedIn Learning | [View certificate](https://www.linkedin.com/learning/certificates/7ada314365a02408b52c4fb9a89fa74331e5a3c52bc2de4085733b7615a7882b/) |
-| Advanced Data Engineering with Snowflake | Snowflake, LinkedIn Learning | [View certificate](https://www.linkedin.com/learning/certificates/a58b69f645561e4f2b00edad53757cdb968296f57aeebe0e47c5a2749cb525c9/) |
+| Data Engineering Professional Certificate by Snowflake | LinkedIn Learning | [View certificate](https://www.linkedin.com/learning/certificates/7ada314365a02408b52c4fb9a89fa74331e5a3c52bc2de4085733b7615a7882b/) |
+| Advanced Data Engineering with Snowflake | LinkedIn Learning | [View certificate](https://www.linkedin.com/learning/certificates/a58b69f645561e4f2b00edad53757cdb968296f57aeebe0e47c5a2749cb525c9/) |
 | Introduction to Modern Data Engineering with Snowflake | LinkedIn Learning | [View certificate](https://www.linkedin.com/learning/certificates/48a628a347b8dc1e069a5d948676df6078eb4e0565d5577405c38d9b0447bcfc/) |
 | Intro to Snowflake for Devs, Data Scientists, Data Engineers | LinkedIn Learning | [View certificate](https://www.linkedin.com/learning/certificates/fb97985b31fde9214ac931586eb53d5ad1e9ec6845579baa84ad34f056e203cf/) |
 | Python for Data Analysis: Solve Real-World Challenges | LinkedIn Learning | [View certificate](https://www.linkedin.com/learning/certificates/cdddd897dacfbe02824f58b0531c80ec57a7acbfcc11cf140c183b93d1fa1a76/) |
